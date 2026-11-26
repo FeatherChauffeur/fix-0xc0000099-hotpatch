@@ -1,6 +1,5 @@
-# fix-0xc0000099-hotpatch
-Windows hotpatch utility for troubleshooting error 0xc0000099 and runtime compatibility issues.
 # Fix 0xc0000099 Hotpatch
+It is suitable for eliminating all errors related to the KB5132061 version.
 
 A Windows troubleshooting and runtime compatibility utility focused on error `0xc0000099`.
 
